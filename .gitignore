@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Models & data (large, downloaded on first run)
+*.pkl
+*.faiss
+
+# Secrets
+.env
+
+# OS
+.DS_Store
